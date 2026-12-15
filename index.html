@@ -528,7 +528,7 @@ function showStep(i) {
 }
 function playDemo(i) {
   showStep(i);
-  if (!calm && i < 4) demoTimer = setTimeout(() => playDemo(i + 1), 10000);
+  if (!calm && i < 4) demoTimer = setTimeout(() => playDemo(i + 1), 3000);
 }
 steps.forEach((b, i) => b.addEventListener('click', () => { clearTimeout(demoTimer); showStep(i); }));
 
